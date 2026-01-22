@@ -4,7 +4,7 @@
 #SBATCH --partition=compute
 #SBATCH --account=innovation
 #SBATCH --time=01:00:00
-#SBATCH --ntasks-per-node=2
+#SBATCH --ntasks=2
 #SBATCH --cpus-per-task=4
 #SBATCH --mem-per-cpu=1GB
 
