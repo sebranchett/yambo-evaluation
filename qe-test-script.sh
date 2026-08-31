@@ -20,7 +20,7 @@ export CPATH=$FFTW_ROOT/include:$CPATH
 # see Prerequisites
 export LC_ALL=C
 
-WORKDIR=./q-e-qe-7.4.1/test-suite
+WORKDIR=./q-e-qe-7.6/test-suite
 cd "$WORKDIR"
 
 # Do not use srun here. The tests will fail and tell you not to
