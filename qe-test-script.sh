@@ -11,7 +11,7 @@
 # find your account with:
 # sacctmgr list -sp user $USER
 
-module load 2024r1
+module load 2026
 module load openmpi
 module load openblas
 module load fftw
