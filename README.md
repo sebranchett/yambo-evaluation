@@ -32,10 +32,6 @@ qe-example-script.sh  # to run the examples
 >
 > `PARA_POSTFIX=""`
 
-> [!NOTE]
-> In file `q-e-qe-7.6/test-suite/ENVIRONMENT` there is a space at the end of the line that defines ESPRESSO_BUILD.
-> Remove the space to get the test-suite to run.
-
 ### Yambo
 Yambo installation instructions [here](https://www.yambo-code.eu/wiki/index.php/Installation). You can download the software [here](https://github.com/yambo-code/yambo/wiki/Releases-%28tar.gz-format%29). Version tested: 5.3.0.
 

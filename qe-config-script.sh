@@ -11,14 +11,11 @@
 # find your account with:
 # sacctmgr list -sp user $USER
 
-module load 2026
-module load openmpi
-module load openblas
-module load fftw
+module load 2026 compilers gcc
+module load 2026 cpu openmpi
+module load 2026 cpu openblas
+module load 2026 cpu fftw
 export CPATH=$FFTW_ROOT/include:$CPATH
-
-# see Prerequisites
-export LC_ALL=C
 
 WORKDIR=./q-e-qe-7.6
 cd "$WORKDIR"

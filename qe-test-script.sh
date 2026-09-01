@@ -3,7 +3,7 @@
 #SBATCH --job-name=qe-test
 #SBATCH --partition=compute
 #SBATCH --account=innovation
-#SBATCH --time=00:59:00
+#SBATCH --time=04:00:00
 #SBATCH --ntasks=4
 #SBATCH --cpus-per-task=1
 #SBATCH --mem-per-cpu=1GB
@@ -11,14 +11,10 @@
 # find your account with:
 # sacctmgr list -sp user $USER
 
-module load 2026
-module load openmpi
-module load openblas
-module load fftw
+module load 2026 cpu openmpi
+module load 2026 cpu openblas
+module load 2026 cpu fftw
 export CPATH=$FFTW_ROOT/include:$CPATH
-
-# see Prerequisites
-export LC_ALL=C
 
 WORKDIR=./q-e-qe-7.6/test-suite
 cd "$WORKDIR"
