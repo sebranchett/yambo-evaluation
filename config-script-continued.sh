@@ -11,14 +11,17 @@
 # find your account with:
 # sacctmgr list -sp user $USER
 
-module load 2026
-module load openmpi
-module load openblas
-module load fftw
+module load 2026 compilers gcc
+module load 2026 cpu autoconf
+module load 2026 cpu automake
+module load 2026 cpu libtool
+module load 2026 cpu openmpi
+module load 2026 cpu openblas
+module load 2026 cpu fftw
 export CPATH=$FFTW_ROOT/include:$CPATH
-# second time do not: module load hdf5
-# second time do not: module load netcdf-c
-# second time do not: module load netcdf-fortran
+# second time do not: module load 2026 cpu hdf5
+# second time do not: module load 2026 cpu netcdf-c
+# second time do not: module load 2026 cpu netcdf-fortran
 
 WORKDIR=./yambo-5.3.0
 cd "$WORKDIR"
@@ -30,7 +33,7 @@ srun ./configure \
     --with-mpi-path=$OPENMPI_ROOT \
     --with-blas-libs="-L${OPENBLAS_ROOT}/lib -lopenblas" \
     --with-fft-path=$FFTW_ROOT \
-    > config_output.log
+    > config_output_continued.log
 
 # second time do not:   --with-hdf5-path=$HDF5_ROOT \
 # second time do not:   --with-netcdf-path=$NETCDF_C_ROOT \

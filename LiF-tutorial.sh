@@ -13,17 +13,14 @@ export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
 # find your account with:
 # sacctmgr list -sp user $USER
 
-module load 2026
-module load openmpi
-module load openblas
-module load fftw
+module load 2026 cpu openmpi
+module load 2026 cpu openblas
+module load 2026 cpu fftw
 export CPATH=$FFTW_ROOT/include:$CPATH
-module load hdf5  # adds path to LD_LIBRARY_PATH
-module load netcdf-c  # adds path to LD_LIBRARY_PATH
-module load netcdf-fortran  # adds path to LD_LIBRARY_PATH
-module load gnuplot
-# See QE Prerequisites
-export LC_ALL=C
+module load 2026 cpu hdf5  # adds path to LD_LIBRARY_PATH
+module load 2026 cpu netcdf-c  # adds path to LD_LIBRARY_PATH
+module load 2026 cpu netcdf-fortran  # adds path to LD_LIBRARY_PATH
+module load 2026 cpu gnuplot
 
 QEDIR=${PWD}/q-e-qe-7.6
 YAMBODIR=${PWD}/yambo-5.3.0
