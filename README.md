@@ -35,9 +35,12 @@ qe-example-script.sh  # to run the examples
 ### Yambo
 Yambo installation instructions [here](https://www.yambo-code.eu/wiki/index.php/Installation). You can download the software [here](https://github.com/yambo-code/yambo/wiki/Releases-%28tar.gz-format%29). Version tested: 5.3.0.
 
-Run 6 scripts:
+Run the first script on a login node. Login nodes have access to the internet. This is necessary to download the Yambo software and the external libraries that Yambo depends on:
+```bash
+./00_fetch_sources.sh
 ```
-tar-script.sh  # to extract Yambo from yambo-5.3.0.tar.gz
+Run 5 scripts:
+```
 config-script.sh  # to configure installation (with DelftBlue HDF5 and NetCDF)
 make-script.sh  # to compile Yambo and supporting tools (with DelftBlue HDF5 and NetCDF)
 config-script-continued.sh  # to configure installation (with Yambo HDF5 and NetCDF)
