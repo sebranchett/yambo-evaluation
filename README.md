@@ -44,13 +44,14 @@ Run 4 scripts for cpu version:
 sbatch 01_configure.slurm  # to configure installation
 sbatch 02_make_ext_libs.slurm  # to compile Yambo external library dependencies
 sbatch 03_make_core.slurm  # to compile Yambo
-check-script.sh  # to check Yambo has been installed
+sbatch 04_check.slurm  # to check Yambo has been installed
 ```
 Run 4 scripts for gpu-a100-small/gpu-a100 version:
 ```bash
 sbatch --partition=gpu-a100-small --account=research-as-cheme 01_configure.slurm  # to configure installation
 sbatch --partition=gpu-a100-small --account=research-as-cheme 02_make_ext_libs.slurm  # to compile Yambo external library dependencies
 sbatch --partition=gpu-a100-small --account=research-as-cheme 03_make_core.slurm  # to compile Yambo
+sbatch --partition=gpu-a100-small --account=research-as-cheme 04_check.slurm  # to check Yambo has been installed
 ```
 
 As explained in the Yambo installation instructions, successful output includes:
