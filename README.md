@@ -39,14 +39,14 @@ Run the first script on a login node. Login nodes have access to the internet. T
 ```bash
 ./00_fetch_sources.sh
 ```
-Run 4 scripts for cpu partitions:
+Run 4 scripts for cpu version:
 ```bash
 sbatch 01_configure.slurm  # to configure installation
 sbatch 02_make_ext_libs.slurm  # to compile Yambo external library dependencies
 sbatch 03_make_core.slurm  # to compile Yambo
 check-script.sh  # to check Yambo has been installed
 ```
-Run 4 scripts for gpu-a100-small and gpu-a100 partitions:
+Run 4 scripts for gpu-a100-small/gpu-a100 version:
 ```bash
 sbatch --partition=gpu-a100-small --account=research-as-cheme 01_configure.slurm  # to configure installation
 sbatch --partition=gpu-a100-small --account=research-as-cheme 02_make_ext_libs.slurm  # to compile Yambo external library dependencies
