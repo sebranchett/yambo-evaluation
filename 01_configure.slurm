@@ -45,7 +45,7 @@ if [[ "$putype" == "gpu" ]]; then
       CPP="cpp -E" FPP="nvfortran -Mpreprocess -E" F90SUFFIX=".f90"
       --enable-cuda-fortran
       --with-cuda-cc=80
-      --with-cuda-runtime="$CUDA_RUNTIME")
+      --with-cuda-runtime="$CUDA_RUNTIME"
   )
 else
   conf=(
