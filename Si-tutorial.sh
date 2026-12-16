@@ -13,20 +13,18 @@ export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
 # find your account with:
 # sacctmgr list -sp user $USER
 
-module load 2026 cpu openmpi
-module load 2026 cpu openblas
-module load 2026 cpu fftw
-export CPATH=$FFTW_ROOT/include:$CPATH
-module load 2026 cpu hdf5  # adds path to LD_LIBRARY_PATH
-module load 2026 cpu netcdf-c  # adds path to LD_LIBRARY_PATH
-module load 2026 cpu netcdf-fortran  # adds path to LD_LIBRARY_PATH
+module use --append .modulefiles
+module load qe
+module load yambo/5.3.0-cpu
 module load 2026 cpu gnuplot
-
 
 QEDIR=${PWD}/q-e-qe-7.6
 YAMBODIR=${PWD}/yambo-5.3.0
 export PATH=$PATH:$QEDIR/bin:$YAMBODIR/bin
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$YAMBODIR/lib
+
+which pw.x
+which yambo
 
 # Reproducing this tutorial:
 # https://www.yambo-code.eu/wiki/index.php/Silicon
