@@ -25,7 +25,7 @@ if [[ "$putype" == "cpu" ]]; then
     module load 2026 $putype fftw
     export CPATH=$FFTW_ROOT/include:$CPATH
 else
-    module load 2026 gpu nvhpc  # /25.7
+    module load 2026 $putype nvhpc  # /25.7
     NVROOT=$(cd "$(dirname "$(which nvfortran)")/../.." && pwd)
     CUDA_RUNTIME=$(ls "$NVROOT/cuda" | grep -E '^[0-9]+\.[0-9]+$')
 fi

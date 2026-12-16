@@ -33,6 +33,8 @@ module load 2026 $putype autoconf
 module load 2026 $putype automake
 module load 2026 $putype libtool
 
+umask 022
+
 YAMBO_VERSION=5.3.0
 PROJ=${PWD}/yambo-$YAMBO_VERSION
 
