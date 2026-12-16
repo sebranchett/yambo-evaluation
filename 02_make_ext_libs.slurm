@@ -4,7 +4,6 @@
 #SBATCH --time=04:00:00
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=2
-#SBATCH --gpus-per-task=1
 #SBATCH --mem-per-cpu=1500M
 #SBATCH --account=innovation
 #SBATCH --output=%x-%j.out
