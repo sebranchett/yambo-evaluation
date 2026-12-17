@@ -11,6 +11,8 @@ local opal_prefix = "/apps/generic/hpc_sdk/Linux_x86_64/25.7/comm_libs/12.9/hpcx
 local bin_opal_prefix = pathJoin(opal_prefix, "bin")
 local lib_opal_prefix = pathJoin(opal_prefix, "lib")
 
+setenv("OPAL_PREFIX", opal_prefix)
+
 prepend_path("PATH", bin_opal_prefix)
 prepend_path("LD_LIBRARY_PATH", lib_opal_prefix)
 
