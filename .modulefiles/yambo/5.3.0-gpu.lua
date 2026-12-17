@@ -14,7 +14,7 @@ local lib_opal_prefix = pathJoin(opal_prefix, "lib")
 prepend_path("PATH", bin_opal_prefix)
 prepend_path("LD_LIBRARY_PATH", lib_opal_prefix)
 
-local prefix = pathJoin("/projects/electronic_structure/qe_yambo_2026", "yambo-5.3.0")
+local prefix = "/projects/electronic_structure/yambo_5.3.0_2026/gpu/yambo-5.3.0"
 local bin_prefix = pathJoin(prefix, "bin")
 local lib_prefix = pathJoin(prefix, "lib")
 
